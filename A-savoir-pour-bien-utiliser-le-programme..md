@@ -1,8 +1,14 @@
 Si vous avez une erreur au lancement regardez cette page : https://github.com/FRZNba/truestretched_valorant/wiki/Erreur-au-lancement.
 
-# Choisir le fichier "gameusersettings.ini".
 
-Vous devez selectionner le fichier gameusersettings.ini qui se trouve dans les APPDATA de valorant.
+#  ⚠️ ATTENTION ⚠️
+#  **Toute manipulation avec le logiciel doit se faire quand le jeu n'est pas lancé**
+
+
+
+## Choisir le fichier "GameUserSettings.ini".
+
+Vous devez sélectionner le fichier gameusersettings.ini qui se trouve dans les APPDATA de valorant.
 
 Pour y accéder cliquez sur choisir un fichier, allez dans votre **disque principal** "C:", votre nom utilisateur, **AppData** (cochez bien afficher éléments masqués)
 
