@@ -3,12 +3,13 @@ Si vous avez une erreur au lancement regardez cette page : https://github.com/FR
 
 #  ⚠️ ATTENTION ⚠️
 #  **Toute manipulation avec le logiciel doit se faire quand le jeu n'est pas lancé**
+# La résolution que vous choisissez DOIT être présente dans votre panneau de contrôle NVIDIA ou AMD ou INTEL ou WINDOWS
 
 
 
 ## Choisir le fichier "GameUserSettings.ini".
 
-Vous devez sélectionner le fichier gameusersettings.ini qui se trouve dans les APPDATA de valorant.
+Vous devez sélectionner le fichier gameusersettings.ini qui se trouve dans les APPDATA de Valorant.
 
 Pour y accéder cliquez sur choisir un fichier, allez dans votre **disque principal** "C:", votre nom utilisateur, **AppData** (cochez bien afficher éléments masqués)
 
