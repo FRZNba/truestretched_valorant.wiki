@@ -3,6 +3,7 @@
 Vous devez selectionner le fichier gameusersettings.ini qui se trouve dans les APPDATA de valorant.
 
 Pour y accéder cliquez sur choisir un fichier, allez dans votre **disque principal** "C:", votre nom utilisateur, **AppData** (cochez bien afficher éléments masqués)
+
 ![image](https://github.com/user-attachments/assets/d22eb1a1-abd5-4b28-a8ac-0d9f47941067)
 
 Ensuite **LOCAL** puis **VALORANT**, **saved** puis **config**.
