@@ -1,5 +1,6 @@
 Si vous avez une erreur au lancement regardez cette page : https://github.com/FRZNba/truestretched_valorant/wiki/Erreur-au-lancement.
 
+Comment choisir le fichier : https://github.com/FRZNba/truestretched_valorant/wiki/Choisir-le-fichier
 
 #  ⚠️ ATTENTION ⚠️
 #  **Toute manipulation avec le logiciel doit se faire quand le jeu n'est pas lancé**
