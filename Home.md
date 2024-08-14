@@ -9,7 +9,7 @@ Comment choisir le fichier : https://github.com/FRZNba/truestretched_valorant/wi
 # Tuto Rapide
 
 
-Mettez votre jeu en plein écran fenêtre ou en fenêtre avant et fermez le jeu (plein écran classique fait bugger le logiciel), appliquez ensuite votre résolution avec le logiciel et enfin, lancez le jeu.
+**Pour les version précédentes a la 3.2** : Mettez votre jeu en plein écran fenêtre ou en fenêtre avant et fermez le jeu (plein écran classique fait bugger le logiciel), appliquez ensuite votre résolution avec le logiciel et enfin, lancez le jeu.
 
 
 La résolution que vous choisissez DOIT être présente dans votre panneau de contrôle NVIDIA ou AMD ou INTEL ou WINDOWS.
