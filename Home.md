@@ -1,3 +1,6 @@
+
+# [Tuto En Video](https://youtu.be/nsnQZeISXdw?si=RDTMH68MTG9L9agn)
+
 Si vous avez une erreur au lancement regardez cette page : https://github.com/FRZNba/truestretched_valorant/wiki/Erreur-au-lancement.
 
 Comment choisir le fichier : https://github.com/FRZNba/truestretched_valorant/wiki/Choisir-le-fichier
