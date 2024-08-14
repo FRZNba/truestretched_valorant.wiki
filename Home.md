@@ -3,7 +3,8 @@ Si vous avez une erreur au lancement regardez cette page : https://github.com/FR
 Comment choisir le fichier : https://github.com/FRZNba/truestretched_valorant/wiki/Choisir-le-fichier
 
 #  ⚠️ ATTENTION A LIRE ABSOLUMENT ⚠️
-#  **Toute manipulation avec le logiciel doit se faire quand le jeu n'est pas lancé.**
+#  Toute manipulation avec le logiciel doit se faire quand le jeu n'est pas lancé.
+#  Votre Résolution doit être présente dans votre panneau de configuration de votre carte graphique (nvidia ou amd)**
 
 
 # Tuto Rapide
