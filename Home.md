@@ -7,7 +7,7 @@ Comment choisir le fichier : https://github.com/FRZNba/truestretched_valorant/wi
 
 #  ⚠️ ATTENTION A LIRE ABSOLUMENT ⚠️
 #  Toute manipulation avec le logiciel doit se faire quand le jeu n'est pas lancé.
-#  Votre Résolution doit être présente dans votre panneau de configuration de votre carte graphique (nvidia ou amd) Les résolution personnalisées fonctionnent.
+#  Votre Résolution doit être présente dans le panneau de configuration de votre carte graphique (nvidia ou amd) Les résolution personnalisées fonctionnent.
 
 
 # Tuto Rapide
